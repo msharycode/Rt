@@ -1,0 +1,46 @@
+name: Deploy RT website
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+  # A branch-based Pages configuration also runs GitHub's Jekyll publisher.
+  # Publish the actual website again after that run, so README never wins.
+  workflow_run:
+    workflows: [pages-build-deployment, pages build and deployment]
+    types: [completed]
+    branches: [main]
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: rt-pages
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - run: npm run build
+      - run: node qa/search-check.mjs && python3 qa/refinements-check.py
+      - run: python3 tools/prepare_pages.py --url https://msharycode.github.io/Rt/
+      - run: python3 qa/pages-check.py
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - name: Deploy the website
+        id: deploy
+        uses: actions/deploy-pages@v4

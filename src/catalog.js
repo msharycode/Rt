@@ -1,15 +1,16 @@
 import {createSearch} from './search-core.js';
 import {animate} from 'motion/mini';
+import {sitePath} from './site-path.js';
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const root=$('#catalog-results');
 if(root)start().catch(()=>{const note=document.createElement('p');note.className='catalog-note';note.textContent='تعذر تحميل البحث. أعد تحميل الصفحة للمحاولة مجددًا.';root.before(note);$('[data-load-more]').hidden=true});
 async function start(){
- const response=await fetch('/catalog-data.json');if(!response.ok)throw Error('catalog');const data=await response.json(),find=createSearch(data.items),groups=new Map(data.groups.map(g=>[g.id,g]));
+ const response=await fetch(sitePath('/catalog-data.json'));if(!response.ok)throw Error('catalog');const data=await response.json(),find=createSearch(data.items),groups=new Map(data.groups.map(g=>[g.id,g]));
  const search=$('#parts-search'),hub=$('.catalog-hub'),tabs=$('.catalog-section-rail');let timer;
  const families=new Map($$('[data-family]').map(b=>[b.dataset.family,b.dataset.familyLabel||b.textContent.trim()]));
  const state={q:'',family:'all',group:'all',sort:'catalog',limit:24};
  function readURL(initial=false){const p=new URLSearchParams(location.search);state.q=p.get('q')||'';state.family=families.has(p.get('family'))?p.get('family'):'all';const id=p.get('group')||(initial?$('.catalog-app').dataset.initialGroup:null);state.group=groups.has(id)?id:'all';state.sort=p.get('sort')==='name'?'name':'catalog';state.limit=24;search.value=state.q;$('#catalog-sort').value=state.sort}
- function url(){const p=new URLSearchParams();if(state.q)p.set('q',state.q);if(state.family!=='all')p.set('family',state.family);if(state.group!=='all')p.set('group',state.group);if(state.sort!=='catalog')p.set('sort',state.sort);return '/products/'+(p.size?'?'+p:'')}
+ function url(){const p=new URLSearchParams();if(state.q)p.set('q',state.q);if(state.family!=='all')p.set('family',state.family);if(state.group!=='all')p.set('group',state.group);if(state.sort!=='catalog')p.set('sort',state.sort);return sitePath('/products/')+(p.size?'?'+p:'')}
  function commit(push=true){const target=url();if(target===location.pathname+location.search)return;const depth=history.state?.rtCatalogDepth||0;history[push?'pushState':'replaceState']({...history.state,rtCatalog:true,rtCatalogDepth:depth+(push?1:0)},'',target);window.dispatchEvent(new Event('site-navigation'))}
  const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
  const zoom='<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="m15 15 5 5M10 7v6M7 10h6"/></svg>';
@@ -40,7 +41,7 @@ async function start(){
  $('[data-reset-query]').onclick=()=>{clearTimeout(timer);search.value='';state.q='';state.limit=24;commit();render();search.focus()};
  $$('[data-group]').forEach(b=>b.addEventListener('click',()=>chooseGroup(b.dataset.group)));
  $$('[data-family]').forEach(b=>b.addEventListener('click',()=>{clearTimeout(timer);state.family=b.dataset.family;state.group='all';state.limit=24;commit();render();revealResults()}));
- document.addEventListener('click',e=>{const a=e.target.closest('.catalog-app a[href^="/products/?group="]');if(!a||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;e.preventDefault();chooseGroup(new URL(a.href).searchParams.get('group'))});
+ document.addEventListener('click',e=>{const a=e.target.closest('.catalog-app a[href^="'+sitePath('/products/?group=')+'"]');if(!a||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;e.preventDefault();chooseGroup(new URL(a.href).searchParams.get('group'))});
  $('#catalog-sort').onchange=e=>{state.sort=e.target.value;commit(false);render()};$('[data-load-more]').onclick=()=>{state.limit+=24;render(true)};
  $('[data-clear-filters]').onclick=()=>{clearTimeout(timer);Object.assign(state,{q:'',family:'all',group:'all',limit:24});search.value='';commit();render();revealResults()};
  $('[data-search-all]').onclick=()=>{state.family='all';state.group='all';state.limit=24;commit();render();revealResults()};
