@@ -1,0 +1,28 @@
+{
+  "status": "passed",
+  "static_html_pages": 37,
+  "catalog_groups": 30,
+  "part_references_published": 219,
+  "excluded_classification_pending": "p32-x1739",
+  "checks": [
+    "Every local link and image source resolves",
+    "All pages have one H1 and a description",
+    "Preview has noindex",
+    "JavaScript syntax valid",
+    "No video element or request until user starts playback",
+    "Video file below 4 MB"
+  ],
+  "browser_checks": [
+    "Desktop hero visually reviewed",
+    "Company film plays at 1280x720 with audio",
+    "Arabic category search returns expected filter",
+    "Category page opens",
+    "Product zoom opens and closes",
+    "WhatsApp inquiry link includes matching image reference",
+    "Phone-width and tablet-width layouts visually reviewed",
+    "No horizontal overflow at 375px and 753px content widths",
+    "Mobile menu opens and navigates",
+    "Choosing Jeddah updates contact city selector"
+  ],
+  "video_bytes": 3183392
+}

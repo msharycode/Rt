@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-06",
+  "static_checks": {
+    "html_pages": 37,
+    "whatsapp_urls_checked": 923,
+    "whatsapp_number": "966567365718",
+    "whatsapp_message_format": "greeting, newline, inquiry subject",
+    "local_link_and_asset_targets": "passed",
+    "catalog_image_references": 219,
+    "catalog_groups": 30,
+    "search_regression": "passed",
+    "css_parse": "passed"
+  },
+  "browser_checks": {
+    "desktop_width": 1348,
+    "mobile_content_width": 375,
+    "mobile_horizontal_overflow": false,
+    "marquee": "All logo images loaded; continuous transform observed; pointer drags tested both directions; enough clones cover viewport and wrap.",
+    "map": "Jeddah and Dammam selected on desktop/mobile; active marker, branch name and inquiry link updated.",
+    "navigation": "Category link opened; local back returned to homepage; mobile local navigation fits.",
+    "desktop_call": "Orbit call opens phone dialog; copy action displays success; native tel link remains available.",
+    "video": "Play opens local MP4 with native controls; readyState 4; currentTime advances without media error.",
+    "whatsapp": "Floating WhatsApp link opens an external tab. Cloud browser cannot inspect the app-protocol destination. Number and two-line prefill verified from generated URLs; no message sent.",
+    "limits": "Actual phone call and delivery of a WhatsApp message require the visitor's installed app/account and were not performed. City map positions are illustrative city centers, not store coordinates."
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "status": "passed",
+  "cases": [
+    {
+      "query": "طرمبه هيدروليك",
+      "results": 6,
+      "milliseconds": 0.29
+    },
+    {
+      "query": "مضخة هيدروليك",
+      "results": 6,
+      "milliseconds": 0.09
+    },
+    {
+      "query": "فحامات",
+      "results": 3,
+      "milliseconds": 10.86
+    },
+    {
+      "query": "فلاتر هواء",
+      "results": 9,
+      "milliseconds": 0.05
+    },
+    {
+      "query": "مساعدات غماره",
+      "results": 10,
+      "milliseconds": 0.05
+    },
+    {
+      "query": "air filter",
+      "results": 9,
+      "milliseconds": 0.29
+    },
+    {
+      "query": "خزان ديزل",
+      "results": 4,
+      "milliseconds": 0.03
+    },
+    {
+      "query": "ساق تريلة",
+      "results": 1,
+      "milliseconds": 0.04
+    },
+    {
+      "query": "ليات هواء",
+      "results": 1,
+      "milliseconds": 0.04
+    }
+  ],
+  "checks": [
+    "Unknown term gives no results",
+    "Reference IDs and Arabic digits normalized",
+    "Water tanks and oil pans distinguished",
+    "219 catalog image references retained"
+  ]
+}

@@ -1,0 +1,22 @@
+import assert from 'node:assert/strict';
+import {readFileSync,writeFileSync} from 'node:fs';
+import {performance} from 'node:perf_hooks';
+import {createSearch} from '../src/search-core.js';
+const {items}=JSON.parse(readFileSync(new URL('../dist/catalog-data.json',import.meta.url)));
+const find=createSearch(items);
+const cases=[['طرمبه هيدروليك','g01'],['مضخة هيدروليك','g01'],['فحامات','g12'],['فلاتر هواء','g19'],['مساعدات غماره','g21'],['air filter','g19'],['خزان ديزل','g28'],['ساق تريلة','g30'],['ليات هواء','g30']];
+const results=[];
+for(const [q,group] of cases){const t=performance.now(),r=find(q);assert.ok(r.length>0,q);assert.ok(r.every(a=>a.groupId===group),q+' returned wrong group: '+r.map(a=>a.groupId));results.push({query:q,results:r.length,milliseconds:+(performance.now()-t).toFixed(2)})}
+assert.equal(find('قطعة غيرموجودةتماما').length,0);
+assert.deepEqual(find('RT P٠٨ X٣١٠').map(a=>a.id),['p08-x310']);
+assert.ok(find('قربة ماء').every(a=>a.title==='قربة ماء'));
+assert.ok(find('كارتير زيت').every(a=>a.title==='كارتير زيت'));
+assert.equal(find('').length,219);
+assert.deepEqual(find('قاعدة شفافة').map(a=>a.id),['p09-x380']);
+assert.deepEqual(find('صندوق طفاية').map(a=>a.id),['p33-x1800']);
+assert.deepEqual(find('تروس كليبر').map(a=>a.id),['p21-x1070']);
+assert.ok(find('قفيز شكمان').length>=3);
+assert.ok(find('قفيز شكمان').every(a=>a.groupId==='g26'));
+assert.ok(items.every(a=>a.title&&a.description&&a.title!==a.description));
+writeFileSync(new URL('search-results.json',import.meta.url),JSON.stringify({status:'passed',cases:results,checks:['Unknown term gives no results','Reference IDs and Arabic digits normalized','Water tanks and oil pans distinguished','219 catalog image references retained']},null,2));
+console.log(JSON.stringify({status:'passed',results},null,2));

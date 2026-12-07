@@ -1,0 +1,1616 @@
+[
+  {
+    "id": "g01",
+    "slug": "hydraulic-pumps",
+    "name": "مضخات الهيدروليك",
+    "english": "Hydraulic pumps",
+    "order": 1,
+    "page": 8,
+    "images": [
+      {
+        "id": "p08-x310",
+        "src": "/assets/parts/p08-x310.webp",
+        "width": 406,
+        "height": 301
+      },
+      {
+        "id": "p08-x311",
+        "src": "/assets/parts/p08-x311.webp",
+        "width": 444,
+        "height": 294
+      },
+      {
+        "id": "p08-x312",
+        "src": "/assets/parts/p08-x312.webp",
+        "width": 480,
+        "height": 237
+      },
+      {
+        "id": "p08-x313",
+        "src": "/assets/parts/p08-x313.webp",
+        "width": 577,
+        "height": 433
+      },
+      {
+        "id": "p08-x314",
+        "src": "/assets/parts/p08-x314.webp",
+        "width": 283,
+        "height": 377
+      },
+      {
+        "id": "p08-x315",
+        "src": "/assets/parts/p08-x315.webp",
+        "width": 500,
+        "height": 500
+      }
+    ]
+  },
+  {
+    "id": "g02",
+    "slug": "hydraulic-valves",
+    "name": "بلوف الهيدروليك",
+    "english": "Hydraulic valves",
+    "order": 2,
+    "page": 8,
+    "images": [
+      {
+        "id": "p08-x316",
+        "src": "/assets/parts/p08-x316.webp",
+        "width": 340,
+        "height": 297
+      },
+      {
+        "id": "p08-x317",
+        "src": "/assets/parts/p08-x317.webp",
+        "width": 289,
+        "height": 266
+      },
+      {
+        "id": "p08-x318",
+        "src": "/assets/parts/p08-x318.webp",
+        "width": 480,
+        "height": 168
+      },
+      {
+        "id": "p08-x319",
+        "src": "/assets/parts/p08-x319.webp",
+        "width": 490,
+        "height": 312
+      },
+      {
+        "id": "p08-x320",
+        "src": "/assets/parts/p08-x320.webp",
+        "width": 520,
+        "height": 255
+      }
+    ]
+  },
+  {
+    "id": "g03",
+    "slug": "gearboxes",
+    "name": "مجموعات القير",
+    "english": "Gearboxes",
+    "order": 3,
+    "page": 9,
+    "images": [
+      {
+        "id": "p09-x374",
+        "src": "/assets/parts/p09-x374.webp",
+        "width": 366,
+        "height": 367
+      },
+      {
+        "id": "p09-x375",
+        "src": "/assets/parts/p09-x375.webp",
+        "width": 323,
+        "height": 306
+      },
+      {
+        "id": "p09-x376",
+        "src": "/assets/parts/p09-x376.webp",
+        "width": 302,
+        "height": 402
+      },
+      {
+        "id": "p09-x377",
+        "src": "/assets/parts/p09-x377.webp",
+        "width": 327,
+        "height": 336
+      },
+      {
+        "id": "p09-x378",
+        "src": "/assets/parts/p09-x378.webp",
+        "width": 383,
+        "height": 264
+      },
+      {
+        "id": "p09-x379",
+        "src": "/assets/parts/p09-x379.webp",
+        "width": 447,
+        "height": 274
+      }
+    ]
+  },
+  {
+    "id": "g04",
+    "slug": "cabin-control",
+    "name": "مفاتيح الغمارة",
+    "english": "Cabin control",
+    "order": 4,
+    "page": 9,
+    "images": [
+      {
+        "id": "p09-x380",
+        "src": "/assets/parts/p09-x380.webp",
+        "width": 241,
+        "height": 317
+      },
+      {
+        "id": "p09-x381",
+        "src": "/assets/parts/p09-x381.webp",
+        "width": 173,
+        "height": 148
+      },
+      {
+        "id": "p09-x382",
+        "src": "/assets/parts/p09-x382.webp",
+        "width": 238,
+        "height": 212
+      },
+      {
+        "id": "p09-x383",
+        "src": "/assets/parts/p09-x383.webp",
+        "width": 320,
+        "height": 606
+      },
+      {
+        "id": "p09-x384",
+        "src": "/assets/parts/p09-x384.webp",
+        "width": 409,
+        "height": 605
+      }
+    ]
+  },
+  {
+    "id": "g05",
+    "slug": "hydraulic-tanks",
+    "name": "خزانات الهيدروليك",
+    "english": "Hydraulic tanks",
+    "order": 5,
+    "page": 10,
+    "images": [
+      {
+        "id": "p10-x437",
+        "src": "/assets/parts/p10-x437.webp",
+        "width": 362,
+        "height": 362
+      },
+      {
+        "id": "p10-x438",
+        "src": "/assets/parts/p10-x438.webp",
+        "width": 309,
+        "height": 309
+      },
+      {
+        "id": "p10-x439",
+        "src": "/assets/parts/p10-x439.webp",
+        "width": 360,
+        "height": 356
+      },
+      {
+        "id": "p10-x440",
+        "src": "/assets/parts/p10-x440.webp",
+        "width": 390,
+        "height": 294
+      },
+      {
+        "id": "p10-x441",
+        "src": "/assets/parts/p10-x441.webp",
+        "width": 578,
+        "height": 324
+      }
+    ]
+  },
+  {
+    "id": "g06",
+    "slug": "hydraulic-control",
+    "name": "وحدات تحكم هيدروليكية",
+    "english": "Hydraulic control",
+    "order": 6,
+    "page": 10,
+    "images": [
+      {
+        "id": "p10-x442",
+        "src": "/assets/parts/p10-x442.webp",
+        "width": 398,
+        "height": 458
+      },
+      {
+        "id": "p10-x443",
+        "src": "/assets/parts/p10-x443.webp",
+        "width": 416,
+        "height": 458
+      },
+      {
+        "id": "p10-x444",
+        "src": "/assets/parts/p10-x444.webp",
+        "width": 295,
+        "height": 458
+      }
+    ]
+  },
+  {
+    "id": "g07",
+    "slug": "hydraulic-cylinders",
+    "name": "بساتم هيدروليك",
+    "english": "Hydraulic Cylinders",
+    "order": 7,
+    "page": 11,
+    "images": [
+      {
+        "id": "p11-x494",
+        "src": "/assets/parts/p11-x494.webp",
+        "width": 655,
+        "height": 353
+      }
+    ]
+  },
+  {
+    "id": "g08",
+    "slug": "cylinder-repair-kits",
+    "name": "أطقم إصلاح بساتم هيدروليك",
+    "english": "Oil seal hydraulic cylinders",
+    "order": 8,
+    "page": 11,
+    "images": [
+      {
+        "id": "p11-x495",
+        "src": "/assets/parts/p11-x495.webp",
+        "width": 275,
+        "height": 183
+      },
+      {
+        "id": "p11-x496",
+        "src": "/assets/parts/p11-x496.webp",
+        "width": 363,
+        "height": 363
+      },
+      {
+        "id": "p11-x497",
+        "src": "/assets/parts/p11-x497.webp",
+        "width": 300,
+        "height": 184
+      }
+    ]
+  },
+  {
+    "id": "g09",
+    "slug": "hydraulic-accessories",
+    "name": "ملحقات أنظمة الهيدروليك",
+    "english": "Hydraulic Accessories",
+    "order": 9,
+    "page": 12,
+    "images": [
+      {
+        "id": "p12-x543",
+        "src": "/assets/parts/p12-x543.webp",
+        "width": 480,
+        "height": 480
+      },
+      {
+        "id": "p12-x544",
+        "src": "/assets/parts/p12-x544.webp",
+        "width": 292,
+        "height": 316
+      },
+      {
+        "id": "p12-x545",
+        "src": "/assets/parts/p12-x545.webp",
+        "width": 379,
+        "height": 398
+      },
+      {
+        "id": "p12-x546",
+        "src": "/assets/parts/p12-x546.webp",
+        "width": 286,
+        "height": 225
+      },
+      {
+        "id": "p12-x547",
+        "src": "/assets/parts/p12-x547.webp",
+        "width": 414,
+        "height": 1080
+      },
+      {
+        "id": "p12-x548",
+        "src": "/assets/parts/p12-x548.webp",
+        "width": 252,
+        "height": 189
+      }
+    ]
+  },
+  {
+    "id": "g10",
+    "slug": "gear-shafts",
+    "name": "أعمدة القير",
+    "english": "Gear shafts",
+    "order": 10,
+    "page": 13,
+    "images": [
+      {
+        "id": "p13-x598",
+        "src": "/assets/parts/p13-x598.webp",
+        "width": 357,
+        "height": 146
+      },
+      {
+        "id": "p13-x599",
+        "src": "/assets/parts/p13-x599.webp",
+        "width": 500,
+        "height": 166
+      },
+      {
+        "id": "p13-x600",
+        "src": "/assets/parts/p13-x600.webp",
+        "width": 429,
+        "height": 117
+      },
+      {
+        "id": "p13-x601",
+        "src": "/assets/parts/p13-x601.webp",
+        "width": 1200,
+        "height": 1600
+      },
+      {
+        "id": "p13-x602",
+        "src": "/assets/parts/p13-x602.webp",
+        "width": 1600,
+        "height": 984
+      },
+      {
+        "id": "p13-x603",
+        "src": "/assets/parts/p13-x603.webp",
+        "width": 800,
+        "height": 533
+      },
+      {
+        "id": "p13-x604",
+        "src": "/assets/parts/p13-x604.webp",
+        "width": 970,
+        "height": 728
+      },
+      {
+        "id": "p13-x605",
+        "src": "/assets/parts/p13-x605.webp",
+        "width": 1444,
+        "height": 944
+      }
+    ]
+  },
+  {
+    "id": "g11",
+    "slug": "air-springs",
+    "name": "منافخ الهواء",
+    "english": "Air spring",
+    "order": 11,
+    "page": 14,
+    "images": [
+      {
+        "id": "p14-x662",
+        "src": "/assets/parts/p14-x662.webp",
+        "width": 1099,
+        "height": 928
+      },
+      {
+        "id": "p14-x663",
+        "src": "/assets/parts/p14-x663.webp",
+        "width": 1247,
+        "height": 1600
+      },
+      {
+        "id": "p14-x664",
+        "src": "/assets/parts/p14-x664.webp",
+        "width": 963,
+        "height": 464
+      },
+      {
+        "id": "p14-x665",
+        "src": "/assets/parts/p14-x665.webp",
+        "width": 938,
+        "height": 1167
+      },
+      {
+        "id": "p14-x666",
+        "src": "/assets/parts/p14-x666.webp",
+        "width": 1185,
+        "height": 1600
+      },
+      {
+        "id": "p14-x667",
+        "src": "/assets/parts/p14-x667.webp",
+        "width": 341,
+        "height": 350
+      },
+      {
+        "id": "p14-x668",
+        "src": "/assets/parts/p14-x668.webp",
+        "width": 333,
+        "height": 592
+      }
+    ]
+  },
+  {
+    "id": "g12",
+    "slug": "brake-pads",
+    "name": "فحمات الفرامل",
+    "english": "Brake pads",
+    "order": 12,
+    "page": 15,
+    "images": [
+      {
+        "id": "p15-x729",
+        "src": "/assets/parts/p15-x729.webp",
+        "width": 591,
+        "height": 591
+      },
+      {
+        "id": "p15-x730",
+        "src": "/assets/parts/p15-x730.webp",
+        "width": 800,
+        "height": 800
+      },
+      {
+        "id": "p15-x731",
+        "src": "/assets/parts/p15-x731.webp",
+        "width": 1600,
+        "height": 1446
+      }
+    ]
+  },
+  {
+    "id": "g13",
+    "slug": "brake-lining",
+    "name": "قماشات فرامل",
+    "english": "Brake lining",
+    "order": 13,
+    "page": 16,
+    "images": [
+      {
+        "id": "p16-x789",
+        "src": "/assets/parts/p16-x789.webp",
+        "width": 503,
+        "height": 496
+      },
+      {
+        "id": "p16-x790",
+        "src": "/assets/parts/p16-x790.webp",
+        "width": 612,
+        "height": 408
+      },
+      {
+        "id": "p16-x791",
+        "src": "/assets/parts/p16-x791.webp",
+        "width": 375,
+        "height": 421
+      },
+      {
+        "id": "p16-x792",
+        "src": "/assets/parts/p16-x792.webp",
+        "width": 500,
+        "height": 500
+      },
+      {
+        "id": "p16-x793",
+        "src": "/assets/parts/p16-x793.webp",
+        "width": 250,
+        "height": 250
+      },
+      {
+        "id": "p16-x794",
+        "src": "/assets/parts/p16-x794.webp",
+        "width": 369,
+        "height": 445
+      }
+    ]
+  },
+  {
+    "id": "g14",
+    "slug": "brake-shoes",
+    "name": "قبقاب فرامل",
+    "english": "Brake shoe",
+    "order": 14,
+    "page": 17,
+    "images": [
+      {
+        "id": "p17-x844",
+        "src": "/assets/parts/p17-x844.webp",
+        "width": 594,
+        "height": 420
+      },
+      {
+        "id": "p17-x845",
+        "src": "/assets/parts/p17-x845.webp",
+        "width": 401,
+        "height": 381
+      },
+      {
+        "id": "p17-x846",
+        "src": "/assets/parts/p17-x846.webp",
+        "width": 520,
+        "height": 480
+      },
+      {
+        "id": "p17-x847",
+        "src": "/assets/parts/p17-x847.webp",
+        "width": 449,
+        "height": 324
+      },
+      {
+        "id": "p17-x848",
+        "src": "/assets/parts/p17-x848.webp",
+        "width": 300,
+        "height": 300
+      }
+    ]
+  },
+  {
+    "id": "g15",
+    "slug": "brake-chambers",
+    "name": "بواكم فرامل",
+    "english": "Brake chamber",
+    "order": 15,
+    "page": 18,
+    "images": [
+      {
+        "id": "p18-x896",
+        "src": "/assets/parts/p18-x896.webp",
+        "width": 411,
+        "height": 400
+      },
+      {
+        "id": "p18-x897",
+        "src": "/assets/parts/p18-x897.webp",
+        "width": 500,
+        "height": 500
+      },
+      {
+        "id": "p18-x898",
+        "src": "/assets/parts/p18-x898.webp",
+        "width": 554,
+        "height": 396
+      },
+      {
+        "id": "p18-x899",
+        "src": "/assets/parts/p18-x899.webp",
+        "width": 434,
+        "height": 416
+      },
+      {
+        "id": "p18-x900",
+        "src": "/assets/parts/p18-x900.webp",
+        "width": 500,
+        "height": 500
+      },
+      {
+        "id": "p18-x901",
+        "src": "/assets/parts/p18-x901.webp",
+        "width": 500,
+        "height": 500
+      }
+    ]
+  },
+  {
+    "id": "g16",
+    "slug": "brake-discs",
+    "name": "دسكات فرامل",
+    "english": "Brake disk",
+    "order": 16,
+    "page": 19,
+    "images": [
+      {
+        "id": "p19-x949",
+        "src": "/assets/parts/p19-x949.webp",
+        "width": 487,
+        "height": 487
+      },
+      {
+        "id": "p19-x950",
+        "src": "/assets/parts/p19-x950.webp",
+        "width": 530,
+        "height": 471
+      },
+      {
+        "id": "p19-x951",
+        "src": "/assets/parts/p19-x951.webp",
+        "width": 487,
+        "height": 487
+      },
+      {
+        "id": "p19-x952",
+        "src": "/assets/parts/p19-x952.webp",
+        "width": 487,
+        "height": 487
+      },
+      {
+        "id": "p19-x953",
+        "src": "/assets/parts/p19-x953.webp",
+        "width": 532,
+        "height": 487
+      },
+      {
+        "id": "p19-x954",
+        "src": "/assets/parts/p19-x954.webp",
+        "width": 577,
+        "height": 432
+      }
+    ]
+  },
+  {
+    "id": "g17",
+    "slug": "drums-hubs",
+    "name": "هوبات فرامل وفلنجات",
+    "english": "Brake drum & wheel hub",
+    "order": 17,
+    "page": 20,
+    "images": [
+      {
+        "id": "p20-x1002",
+        "src": "/assets/parts/p20-x1002.webp",
+        "width": 403,
+        "height": 403
+      },
+      {
+        "id": "p20-x1003",
+        "src": "/assets/parts/p20-x1003.webp",
+        "width": 477,
+        "height": 502
+      },
+      {
+        "id": "p20-x1004",
+        "src": "/assets/parts/p20-x1004.webp",
+        "width": 500,
+        "height": 497
+      },
+      {
+        "id": "p20-x1005",
+        "src": "/assets/parts/p20-x1005.webp",
+        "width": 500,
+        "height": 402
+      },
+      {
+        "id": "p20-x1006",
+        "src": "/assets/parts/p20-x1006.webp",
+        "width": 393,
+        "height": 352
+      },
+      {
+        "id": "p20-x1007",
+        "src": "/assets/parts/p20-x1007.webp",
+        "width": 332,
+        "height": 332
+      }
+    ]
+  },
+  {
+    "id": "g18",
+    "slug": "brake-calipers",
+    "name": "كليبرات فرامل",
+    "english": "Brake cliper",
+    "order": 18,
+    "page": 21,
+    "images": [
+      {
+        "id": "p21-x1055",
+        "src": "/assets/parts/p21-x1055.webp",
+        "width": 590,
+        "height": 408
+      },
+      {
+        "id": "p21-x1056",
+        "src": "/assets/parts/p21-x1056.webp",
+        "width": 327,
+        "height": 327
+      },
+      {
+        "id": "p21-x1057",
+        "src": "/assets/parts/p21-x1057.webp",
+        "width": 305,
+        "height": 276
+      },
+      {
+        "id": "p21-x1058",
+        "src": "/assets/parts/p21-x1058.webp",
+        "width": 435,
+        "height": 168
+      },
+      {
+        "id": "p21-x1059",
+        "src": "/assets/parts/p21-x1059.webp",
+        "width": 327,
+        "height": 327
+      },
+      {
+        "id": "p21-x1060",
+        "src": "/assets/parts/p21-x1060.webp",
+        "width": 534,
+        "height": 401
+      },
+      {
+        "id": "p21-x1061",
+        "src": "/assets/parts/p21-x1061.webp",
+        "width": 433,
+        "height": 526
+      },
+      {
+        "id": "p21-x1062",
+        "src": "/assets/parts/p21-x1062.webp",
+        "width": 363,
+        "height": 180
+      },
+      {
+        "id": "p21-x1063",
+        "src": "/assets/parts/p21-x1063.webp",
+        "width": 374,
+        "height": 178
+      },
+      {
+        "id": "p21-x1064",
+        "src": "/assets/parts/p21-x1064.webp",
+        "width": 377,
+        "height": 433
+      },
+      {
+        "id": "p21-x1065",
+        "src": "/assets/parts/p21-x1065.webp",
+        "width": 170,
+        "height": 102
+      },
+      {
+        "id": "p21-x1066",
+        "src": "/assets/parts/p21-x1066.webp",
+        "width": 236,
+        "height": 246
+      },
+      {
+        "id": "p21-x1067",
+        "src": "/assets/parts/p21-x1067.webp",
+        "width": 505,
+        "height": 419
+      },
+      {
+        "id": "p21-x1069",
+        "src": "/assets/parts/p21-x1069.webp",
+        "width": 327,
+        "height": 327
+      },
+      {
+        "id": "p21-x1070",
+        "src": "/assets/parts/p21-x1070.webp",
+        "width": 523,
+        "height": 301
+      }
+    ]
+  },
+  {
+    "id": "g19",
+    "slug": "air-filters",
+    "name": "فلاتر الهواء",
+    "english": "Air filter",
+    "order": 19,
+    "page": 22,
+    "images": [
+      {
+        "id": "p22-x1127",
+        "src": "/assets/parts/p22-x1127.webp",
+        "width": 491,
+        "height": 302
+      },
+      {
+        "id": "p22-x1128",
+        "src": "/assets/parts/p22-x1128.webp",
+        "width": 450,
+        "height": 323
+      },
+      {
+        "id": "p22-x1129",
+        "src": "/assets/parts/p22-x1129.webp",
+        "width": 188,
+        "height": 375
+      },
+      {
+        "id": "p22-x1130",
+        "src": "/assets/parts/p22-x1130.webp",
+        "width": 273,
+        "height": 485
+      },
+      {
+        "id": "p22-x1131",
+        "src": "/assets/parts/p22-x1131.webp",
+        "width": 348,
+        "height": 492
+      },
+      {
+        "id": "p22-x1132",
+        "src": "/assets/parts/p22-x1132.webp",
+        "width": 508,
+        "height": 457
+      },
+      {
+        "id": "p22-x1133",
+        "src": "/assets/parts/p22-x1133.webp",
+        "width": 488,
+        "height": 424
+      },
+      {
+        "id": "p22-x1134",
+        "src": "/assets/parts/p22-x1134.webp",
+        "width": 370,
+        "height": 359
+      },
+      {
+        "id": "p22-x1135",
+        "src": "/assets/parts/p22-x1135.webp",
+        "width": 381,
+        "height": 367
+      }
+    ]
+  },
+  {
+    "id": "g20",
+    "slug": "steering-rods",
+    "name": "أذرعة دركسيون والرباطات",
+    "english": "Steering rod & V-Rod",
+    "order": 20,
+    "page": 23,
+    "images": [
+      {
+        "id": "p23-x1186",
+        "src": "/assets/parts/p23-x1186.webp",
+        "width": 413,
+        "height": 410
+      },
+      {
+        "id": "p23-x1187",
+        "src": "/assets/parts/p23-x1187.webp",
+        "width": 162,
+        "height": 504
+      },
+      {
+        "id": "p23-x1188",
+        "src": "/assets/parts/p23-x1188.webp",
+        "width": 433,
+        "height": 577
+      },
+      {
+        "id": "p23-x1189",
+        "src": "/assets/parts/p23-x1189.webp",
+        "width": 506,
+        "height": 493
+      },
+      {
+        "id": "p23-x1190",
+        "src": "/assets/parts/p23-x1190.webp",
+        "width": 645,
+        "height": 202
+      },
+      {
+        "id": "p23-x1191",
+        "src": "/assets/parts/p23-x1191.webp",
+        "width": 624,
+        "height": 134
+      },
+      {
+        "id": "p23-x1192",
+        "src": "/assets/parts/p23-x1192.webp",
+        "width": 640,
+        "height": 104
+      }
+    ]
+  },
+  {
+    "id": "g21",
+    "slug": "cabin-shocks",
+    "name": "مساعدات غمارة",
+    "english": "Cabin Shock Absorber",
+    "order": 21,
+    "page": 24,
+    "images": [
+      {
+        "id": "p24-x1241",
+        "src": "/assets/parts/p24-x1241.webp",
+        "width": 422,
+        "height": 322
+      },
+      {
+        "id": "p24-x1242",
+        "src": "/assets/parts/p24-x1242.webp",
+        "width": 500,
+        "height": 333
+      },
+      {
+        "id": "p24-x1243",
+        "src": "/assets/parts/p24-x1243.webp",
+        "width": 694,
+        "height": 192
+      },
+      {
+        "id": "p24-x1244",
+        "src": "/assets/parts/p24-x1244.webp",
+        "width": 833,
+        "height": 263
+      },
+      {
+        "id": "p24-x1245",
+        "src": "/assets/parts/p24-x1245.webp",
+        "width": 710,
+        "height": 260
+      },
+      {
+        "id": "p24-x1246",
+        "src": "/assets/parts/p24-x1246.webp",
+        "width": 782,
+        "height": 281
+      },
+      {
+        "id": "p24-x1247",
+        "src": "/assets/parts/p24-x1247.webp",
+        "width": 765,
+        "height": 288
+      },
+      {
+        "id": "p24-x1248",
+        "src": "/assets/parts/p24-x1248.webp",
+        "width": 551,
+        "height": 369
+      },
+      {
+        "id": "p24-x1249",
+        "src": "/assets/parts/p24-x1249.webp",
+        "width": 501,
+        "height": 380
+      },
+      {
+        "id": "p24-x1250",
+        "src": "/assets/parts/p24-x1250.webp",
+        "width": 547,
+        "height": 289
+      }
+    ]
+  },
+  {
+    "id": "g22",
+    "slug": "chassis-shocks",
+    "name": "مساعدات شاسيه",
+    "english": "Shock absorber",
+    "order": 22,
+    "page": 25,
+    "images": [
+      {
+        "id": "p25-x1303",
+        "src": "/assets/parts/p25-x1303.webp",
+        "width": 750,
+        "height": 210
+      },
+      {
+        "id": "p25-x1304",
+        "src": "/assets/parts/p25-x1304.webp",
+        "width": 701,
+        "height": 210
+      },
+      {
+        "id": "p25-x1305",
+        "src": "/assets/parts/p25-x1305.webp",
+        "width": 711,
+        "height": 222
+      },
+      {
+        "id": "p25-x1306",
+        "src": "/assets/parts/p25-x1306.webp",
+        "width": 730,
+        "height": 288
+      },
+      {
+        "id": "p25-x1307",
+        "src": "/assets/parts/p25-x1307.webp",
+        "width": 744,
+        "height": 271
+      },
+      {
+        "id": "p25-x1308",
+        "src": "/assets/parts/p25-x1308.webp",
+        "width": 801,
+        "height": 219
+      },
+      {
+        "id": "p25-x1309",
+        "src": "/assets/parts/p25-x1309.webp",
+        "width": 824,
+        "height": 282
+      },
+      {
+        "id": "p25-x1310",
+        "src": "/assets/parts/p25-x1310.webp",
+        "width": 901,
+        "height": 266
+      },
+      {
+        "id": "p25-x1311",
+        "src": "/assets/parts/p25-x1311.webp",
+        "width": 824,
+        "height": 282
+      },
+      {
+        "id": "p25-x1312",
+        "src": "/assets/parts/p25-x1312.webp",
+        "width": 901,
+        "height": 266
+      }
+    ]
+  },
+  {
+    "id": "g23",
+    "slug": "expansion-tanks-oil-pans",
+    "name": "قربة الماء وكارتيرات زيت",
+    "english": "Expansion tank & OIL PAN",
+    "order": 23,
+    "page": 26,
+    "images": [
+      {
+        "id": "p26-x1362",
+        "src": "/assets/parts/p26-x1362.webp",
+        "width": 525,
+        "height": 476
+      },
+      {
+        "id": "p26-x1363",
+        "src": "/assets/parts/p26-x1363.webp",
+        "width": 619,
+        "height": 403
+      },
+      {
+        "id": "p26-x1364",
+        "src": "/assets/parts/p26-x1364.webp",
+        "width": 556,
+        "height": 449
+      },
+      {
+        "id": "p26-x1365",
+        "src": "/assets/parts/p26-x1365.webp",
+        "width": 500,
+        "height": 500
+      },
+      {
+        "id": "p26-x1366",
+        "src": "/assets/parts/p26-x1366.webp",
+        "width": 479,
+        "height": 420
+      },
+      {
+        "id": "p26-x1367",
+        "src": "/assets/parts/p26-x1367.webp",
+        "width": 477,
+        "height": 240
+      },
+      {
+        "id": "p26-x1368",
+        "src": "/assets/parts/p26-x1368.webp",
+        "width": 384,
+        "height": 340
+      },
+      {
+        "id": "p26-x1369",
+        "src": "/assets/parts/p26-x1369.webp",
+        "width": 418,
+        "height": 446
+      }
+    ]
+  },
+  {
+    "id": "g24",
+    "slug": "window-motors",
+    "name": "ماكينة زجاج",
+    "english": "Window lifter motor",
+    "order": 24,
+    "page": 27,
+    "images": [
+      {
+        "id": "p27-x1419",
+        "src": "/assets/parts/p27-x1419.webp",
+        "width": 483,
+        "height": 386
+      },
+      {
+        "id": "p27-x1420",
+        "src": "/assets/parts/p27-x1420.webp",
+        "width": 634,
+        "height": 394
+      },
+      {
+        "id": "p27-x1421",
+        "src": "/assets/parts/p27-x1421.webp",
+        "width": 606,
+        "height": 364
+      },
+      {
+        "id": "p27-x1422",
+        "src": "/assets/parts/p27-x1422.webp",
+        "width": 546,
+        "height": 457
+      }
+    ]
+  },
+  {
+    "id": "g25",
+    "slug": "rubber-bushings",
+    "name": "جلب التوازن",
+    "english": "Rubber bushing",
+    "order": 25,
+    "page": 28,
+    "images": [
+      {
+        "id": "p28-x1468",
+        "src": "/assets/parts/p28-x1468.webp",
+        "width": 300,
+        "height": 290
+      },
+      {
+        "id": "p28-x1469",
+        "src": "/assets/parts/p28-x1469.webp",
+        "width": 450,
+        "height": 338
+      },
+      {
+        "id": "p28-x1470",
+        "src": "/assets/parts/p28-x1470.webp",
+        "width": 379,
+        "height": 379
+      },
+      {
+        "id": "p28-x1471",
+        "src": "/assets/parts/p28-x1471.webp",
+        "width": 324,
+        "height": 314
+      },
+      {
+        "id": "p28-x1472",
+        "src": "/assets/parts/p28-x1472.webp",
+        "width": 463,
+        "height": 463
+      },
+      {
+        "id": "p28-x1473",
+        "src": "/assets/parts/p28-x1473.webp",
+        "width": 351,
+        "height": 309
+      },
+      {
+        "id": "p28-x1474",
+        "src": "/assets/parts/p28-x1474.webp",
+        "width": 193,
+        "height": 214
+      },
+      {
+        "id": "p28-x1475",
+        "src": "/assets/parts/p28-x1475.webp",
+        "width": 314,
+        "height": 261
+      },
+      {
+        "id": "p28-x1476",
+        "src": "/assets/parts/p28-x1476.webp",
+        "width": 370,
+        "height": 346
+      },
+      {
+        "id": "p28-x1477",
+        "src": "/assets/parts/p28-x1477.webp",
+        "width": 233,
+        "height": 350
+      },
+      {
+        "id": "p28-x1478",
+        "src": "/assets/parts/p28-x1478.webp",
+        "width": 330,
+        "height": 266
+      },
+      {
+        "id": "p28-x1479",
+        "src": "/assets/parts/p28-x1479.webp",
+        "width": 313,
+        "height": 168
+      },
+      {
+        "id": "p28-x1480",
+        "src": "/assets/parts/p28-x1480.webp",
+        "width": 1600,
+        "height": 712
+      }
+    ]
+  },
+  {
+    "id": "g26",
+    "slug": "exhaust-systems",
+    "name": "الشكمانات",
+    "english": "Exhaust systems",
+    "order": 26,
+    "page": 29,
+    "images": [
+      {
+        "id": "p29-x1536",
+        "src": "/assets/parts/p29-x1536.webp",
+        "width": 232,
+        "height": 232
+      },
+      {
+        "id": "p29-x1537",
+        "src": "/assets/parts/p29-x1537.webp",
+        "width": 325,
+        "height": 244
+      },
+      {
+        "id": "p29-x1538",
+        "src": "/assets/parts/p29-x1538.webp",
+        "width": 307,
+        "height": 146
+      },
+      {
+        "id": "p29-x1539",
+        "src": "/assets/parts/p29-x1539.webp",
+        "width": 289,
+        "height": 146
+      },
+      {
+        "id": "p29-x1540",
+        "src": "/assets/parts/p29-x1540.webp",
+        "width": 281,
+        "height": 281
+      },
+      {
+        "id": "p29-x1541",
+        "src": "/assets/parts/p29-x1541.webp",
+        "width": 270,
+        "height": 179
+      },
+      {
+        "id": "p29-x1542",
+        "src": "/assets/parts/p29-x1542.webp",
+        "width": 360,
+        "height": 219
+      },
+      {
+        "id": "p29-x1543",
+        "src": "/assets/parts/p29-x1543.webp",
+        "width": 237,
+        "height": 188
+      },
+      {
+        "id": "p29-x1544",
+        "src": "/assets/parts/p29-x1544.webp",
+        "width": 225,
+        "height": 225
+      },
+      {
+        "id": "p29-x1545",
+        "src": "/assets/parts/p29-x1545.webp",
+        "width": 210,
+        "height": 142
+      },
+      {
+        "id": "p29-x1546",
+        "src": "/assets/parts/p29-x1546.webp",
+        "width": 419,
+        "height": 169
+      },
+      {
+        "id": "p29-x1547",
+        "src": "/assets/parts/p29-x1547.webp",
+        "width": 399,
+        "height": 177
+      },
+      {
+        "id": "p29-x1548",
+        "src": "/assets/parts/p29-x1548.webp",
+        "width": 197,
+        "height": 265
+      },
+      {
+        "id": "p29-x1549",
+        "src": "/assets/parts/p29-x1549.webp",
+        "width": 281,
+        "height": 253
+      },
+      {
+        "id": "p29-x1550",
+        "src": "/assets/parts/p29-x1550.webp",
+        "width": 225,
+        "height": 224
+      },
+      {
+        "id": "p29-x1551",
+        "src": "/assets/parts/p29-x1551.webp",
+        "width": 189,
+        "height": 187
+      },
+      {
+        "id": "p29-x1552",
+        "src": "/assets/parts/p29-x1552.webp",
+        "width": 304,
+        "height": 164
+      },
+      {
+        "id": "p29-x1553",
+        "src": "/assets/parts/p29-x1553.webp",
+        "width": 485,
+        "height": 146
+      },
+      {
+        "id": "p29-x1554",
+        "src": "/assets/parts/p29-x1554.webp",
+        "width": 338,
+        "height": 210
+      },
+      {
+        "id": "p29-x1555",
+        "src": "/assets/parts/p29-x1555.webp",
+        "width": 323,
+        "height": 113
+      },
+      {
+        "id": "p29-x1556",
+        "src": "/assets/parts/p29-x1556.webp",
+        "width": 327,
+        "height": 196
+      }
+    ]
+  },
+  {
+    "id": "g27",
+    "slug": "fifth-wheel",
+    "name": "راحة الجر",
+    "english": "Fifth wheel",
+    "order": 27,
+    "page": 30,
+    "images": [
+      {
+        "id": "p30-x1619",
+        "src": "/assets/parts/p30-x1619.webp",
+        "width": 550,
+        "height": 389
+      },
+      {
+        "id": "p30-x1620",
+        "src": "/assets/parts/p30-x1620.webp",
+        "width": 368,
+        "height": 319
+      },
+      {
+        "id": "p30-x1621",
+        "src": "/assets/parts/p30-x1621.webp",
+        "width": 360,
+        "height": 369
+      },
+      {
+        "id": "p30-x1622",
+        "src": "/assets/parts/p30-x1622.webp",
+        "width": 421,
+        "height": 281
+      },
+      {
+        "id": "p30-x1623",
+        "src": "/assets/parts/p30-x1623.webp",
+        "width": 424,
+        "height": 322
+      },
+      {
+        "id": "p30-x1624",
+        "src": "/assets/parts/p30-x1624.webp",
+        "width": 400,
+        "height": 225
+      },
+      {
+        "id": "p30-x1625",
+        "src": "/assets/parts/p30-x1625.webp",
+        "width": 319,
+        "height": 319
+      },
+      {
+        "id": "p30-x1626",
+        "src": "/assets/parts/p30-x1626.webp",
+        "width": 500,
+        "height": 500
+      },
+      {
+        "id": "p30-x1627",
+        "src": "/assets/parts/p30-x1627.webp",
+        "width": 407,
+        "height": 314
+      },
+      {
+        "id": "p30-x1628",
+        "src": "/assets/parts/p30-x1628.webp",
+        "width": 316,
+        "height": 211
+      },
+      {
+        "id": "p30-x1629",
+        "src": "/assets/parts/p30-x1629.webp",
+        "width": 340,
+        "height": 255
+      },
+      {
+        "id": "p30-x1630",
+        "src": "/assets/parts/p30-x1630.webp",
+        "width": 340,
+        "height": 328
+      }
+    ]
+  },
+  {
+    "id": "g28",
+    "slug": "fuel-tanks",
+    "name": "خزانات الديزل",
+    "english": "Fuel tanks",
+    "order": 28,
+    "page": 31,
+    "images": [
+      {
+        "id": "p31-x1684",
+        "src": "/assets/parts/p31-x1684.webp",
+        "width": 546,
+        "height": 346
+      },
+      {
+        "id": "p31-x1685",
+        "src": "/assets/parts/p31-x1685.webp",
+        "width": 705,
+        "height": 354
+      },
+      {
+        "id": "p31-x1686",
+        "src": "/assets/parts/p31-x1686.webp",
+        "width": 611,
+        "height": 357
+      },
+      {
+        "id": "p31-x1687",
+        "src": "/assets/parts/p31-x1687.webp",
+        "width": 421,
+        "height": 340
+      }
+    ]
+  },
+  {
+    "id": "g29",
+    "slug": "wheel-rims",
+    "name": "جنوط كفرات",
+    "english": "Wheel rim",
+    "order": 29,
+    "page": 32,
+    "images": [
+      {
+        "id": "p32-x1733",
+        "src": "/assets/parts/p32-x1733.webp",
+        "width": 442,
+        "height": 438
+      },
+      {
+        "id": "p32-x1734",
+        "src": "/assets/parts/p32-x1734.webp",
+        "width": 404,
+        "height": 449
+      },
+      {
+        "id": "p32-x1735",
+        "src": "/assets/parts/p32-x1735.webp",
+        "width": 257,
+        "height": 500
+      },
+      {
+        "id": "p32-x1736",
+        "src": "/assets/parts/p32-x1736.webp",
+        "width": 255,
+        "height": 500
+      },
+      {
+        "id": "p32-x1737",
+        "src": "/assets/parts/p32-x1737.webp",
+        "width": 416,
+        "height": 376
+      },
+      {
+        "id": "p32-x1738",
+        "src": "/assets/parts/p32-x1738.webp",
+        "width": 500,
+        "height": 500
+      }
+    ]
+  },
+  {
+    "id": "g30",
+    "slug": "trailer-accessories",
+    "name": "ملحقات المقطورات",
+    "english": "Trailer Accessories",
+    "order": 30,
+    "page": 33,
+    "images": [
+      {
+        "id": "p33-x1789",
+        "src": "/assets/parts/p33-x1789.webp",
+        "width": 242,
+        "height": 290
+      },
+      {
+        "id": "p33-x1790",
+        "src": "/assets/parts/p33-x1790.webp",
+        "width": 519,
+        "height": 394
+      },
+      {
+        "id": "p33-x1791",
+        "src": "/assets/parts/p33-x1791.webp",
+        "width": 584,
+        "height": 350
+      },
+      {
+        "id": "p33-x1792",
+        "src": "/assets/parts/p33-x1792.webp",
+        "width": 390,
+        "height": 480
+      },
+      {
+        "id": "p33-x1793",
+        "src": "/assets/parts/p33-x1793.webp",
+        "width": 531,
+        "height": 307
+      },
+      {
+        "id": "p33-x1794",
+        "src": "/assets/parts/p33-x1794.webp",
+        "width": 317,
+        "height": 367
+      },
+      {
+        "id": "p33-x1795",
+        "src": "/assets/parts/p33-x1795.webp",
+        "width": 415,
+        "height": 284
+      },
+      {
+        "id": "p33-x1796",
+        "src": "/assets/parts/p33-x1796.webp",
+        "width": 429,
+        "height": 281
+      },
+      {
+        "id": "p33-x1797",
+        "src": "/assets/parts/p33-x1797.webp",
+        "width": 488,
+        "height": 200
+      },
+      {
+        "id": "p33-x1798",
+        "src": "/assets/parts/p33-x1798.webp",
+        "width": 325,
+        "height": 302
+      },
+      {
+        "id": "p33-x1799",
+        "src": "/assets/parts/p33-x1799.webp",
+        "width": 305,
+        "height": 300
+      },
+      {
+        "id": "p33-x1800",
+        "src": "/assets/parts/p33-x1800.webp",
+        "width": 245,
+        "height": 461
+      },
+      {
+        "id": "p33-x1801",
+        "src": "/assets/parts/p33-x1801.webp",
+        "width": 800,
+        "height": 547
+      }
+    ]
+  }
+]

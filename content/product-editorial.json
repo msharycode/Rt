@@ -1,0 +1,15 @@
+{
+  "review_date": "2026-12-07",
+  "records": "product-details.tsv",
+  "catalog_image_references": 219,
+  "method": "Names retain broad catalog classifications and distinguish visible subcomponents. Short descriptions document visible geometry and included components in the original catalog images.",
+  "sources": ["content/catalog.json", "dist/assets/parts/*.webp"],
+  "review_scope": "All 219 retained images visually inspected in six review sheets, covering the 30 original catalog groups.",
+  "technical_verification": "Descriptions are visual catalog descriptions. Exact OEM identity, fitment, specifications, material composition, stock, pricing and sale-pack contents are not independently verified. Described grouped images are not asserted to be a single orderable SKU.",
+  "ux_references": [
+    "https://baymard.com/research-articles/product-listing-information",
+    "https://baymard.com/research-articles/how-to-design-applied-filters",
+    "https://baymard.com/research-articles/ecommerce-over-categorization",
+    "https://dokhna.com/store"
+  ]
+}

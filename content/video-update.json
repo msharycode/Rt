@@ -1,0 +1,24 @@
+{
+  "source_upload": "87956.mp4",
+  "source_library_file_id": "libfile_d651d9303ba08191aeadcfb9b37826df",
+  "source_sha256": "3c25a0b443eaec5329566f1b013e3f66d53aad49c83b8eba6fc31558fe1fc382",
+  "web_file": "/assets/company-film-v6.mp4",
+  "web_sha256": "38fdcc62ad5b53cf0726e78cfd12f02f8b9aaa299c0dafcd2c78f537089f09fe",
+  "duration_seconds": 52.010667,
+  "width": 1280,
+  "height": 720,
+  "fps": 30,
+  "size_bytes": 6505690,
+  "audio": "Original AAC packets copied; no soundtrack changes",
+  "poster": "/assets/company-film-v6-poster.webp",
+  "video_loading": "On explicit play, no preload before user action",
+  "audio_packet_md5": "MD5=302b3d5dc2d2e7e87db53320842aad55",
+  "decode_validation": "Complete file decoded without errors",
+  "browser_check": {
+    "video_element_before_click": false,
+    "selected_source": "company-film-v6.mp4",
+    "ready_state_after_play": 4,
+    "playback_time_observed_seconds": 5.14,
+    "playback_error": null
+  }
+}

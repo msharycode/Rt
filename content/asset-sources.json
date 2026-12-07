@@ -1,0 +1,19 @@
+{
+  "catalog_source_library_id": "libfile_e9b7b17a22488191a8b4d601d1611e17",
+  "video_source_library_id": "libfile_d651d9303ba08191aeadcfb9b37826df",
+  "video_project_library_id": "libfile_05b0c23436e081919124420926eb17ca",
+  "logo": "public/brand/rt.png from approved final video project",
+  "hero": "Original catalog cover photograph, p1 xref9",
+  "excluded_pending_confirmation": [
+    "p32-x1739"
+  ],
+  "contact_phone": "0567365718 as catalog p36 and approved video",
+  "brand_colors": {
+    "colors_sampled_from_cover": {
+      "yellow": "#FFED00",
+      "dark_navy": "#040C1F",
+      "white": "#FFFFFF"
+    },
+    "color_status": "عينات RGB من الغلاف المرسوم؛ ليست مواصفة ألوان رسمية للطباعة"
+  }
+}

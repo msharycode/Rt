@@ -1,0 +1,52 @@
+{
+  "status": "passed",
+  "static_pages": 37,
+  "groups": 30,
+  "image_references": 219,
+  "checks": [
+    "All internal links and assets resolve",
+    "One H1 per page",
+    "No video before user starts playback",
+    "Preview excluded from indexing",
+    "Client logo reused",
+    "Same 30 catalog groups and 219 published reference images",
+    "All pages use expandable circular contact control",
+    "Original fixed contact bar removed",
+    "Representative coverage present",
+    "Fuzzy search and spelling tests passed",
+    "Responsive phone layout reviewed without horizontal overflow",
+    "Mobile filters and contact circles work",
+    "Image zoom works on dynamically rendered cards",
+    "Load more extends 24 to 48 images",
+    "Mobile filter apply keeps the selected category",
+    "Marquee pause and resume verified"
+  ],
+  "performance_assets": {
+    "styles.css": {
+      "bytes": 28685,
+      "gzip_bytes": 6740
+    },
+    "experience.css": {
+      "bytes": 36501,
+      "gzip_bytes": 8320
+    },
+    "app.js": {
+      "bytes": 5061,
+      "gzip_bytes": 1837
+    },
+    "movement.js": {
+      "bytes": 9110,
+      "gzip_bytes": 3511
+    },
+    "catalog.js": {
+      "bytes": 44414,
+      "gzip_bytes": 15816
+    },
+    "catalog-data.json": {
+      "bytes": 268060,
+      "gzip_bytes": 12360
+    }
+  },
+  "remaining": "GitHub repository access not yet granted",
+  "github_status": "mshar77 has no accessible installation; msharycode connection works for two other repositories but cannot access Rt"
+}
