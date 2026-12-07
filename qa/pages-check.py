@@ -68,5 +68,5 @@ for path in ROOT.glob('*.css'):
         check_url(match[1], SITE + path.name)
 assert (ROOT / '.nojekyll').is_file()
 assert (ROOT / 'assets/company-film-v6.mp4').stat().st_size == 6505690
-assert len(pages) == 37
+assert len(pages) == 38
 print(json.dumps({'status': 'passed', 'pages': len(pages), 'links': links, 'catalog_images': len(data['items'])}))

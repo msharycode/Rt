@@ -29,7 +29,7 @@ def check_wa(url):
     assert len(lines)==2 and lines[0]=='السلام عليكم ورحمة الله وبركاته' and lines[1].startswith('استفسار عن '),message
     count+=1
 
-pages=list(DIST.rglob('*.html'))
+pages=[f for f in DIST.rglob('*.html') if 'review' not in f.relative_to(DIST).parts]
 for f in pages:
     if '__qa' in f.parts:continue
     raw=f.read_text();p=Page();p.feed(raw)

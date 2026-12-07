@@ -108,6 +108,8 @@ from experience import install
 install(globals())
 shutil.copyfile(ROOT/'src/interface.js',DIST/'app.js')
 home();catalog_page();product_pages();services_page();about_page();contact_page();credits()
+from review_page import build_review
+build_review(ROOT,DIST,BASE)
 (DIST/'robots.txt').write_text('User-agent: *\nDisallow: /\n')
 # This private preview intentionally stays out of search engines until the real domain is connected.
 (DIST/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join('<url><loc>'+BASE+p+'</loc></url>' for p in PATHS if p!='/media-credits/')+'</urlset>')
