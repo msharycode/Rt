@@ -76,4 +76,12 @@ assert.equal(damaged.status.saved, false);
 assert.equal(damaged.importSnapshot(JSON.parse(good)), true);
 assert.equal(openReviewStore(storage, items, clock).snapshot.entries[items[0].id].title, 'طرمبة رفع');
 
+// After accepted names are published, the next edit must use the new baseline.
+const acceptedItems = items.map((item, index) => index === 0 ? {...item, title: 'طرمبة رفع'} : item);
+const accepted = openReviewStore(storage, acceptedItems, clock);
+assert.equal(changedItems(accepted.snapshot, acceptedItems).length, 0);
+accepted.setTitle(items[0].id, 'طرمبة رفع جديدة');
+assert.equal(accepted.exportSnapshot('review').changes[0].originalTitle, 'طرمبة رفع');
+assert.equal(accepted.exportSnapshot('review').changes[0].title, 'طرمبة رفع جديدة');
+
 console.log('Passed: immediate persistence, reopen, position restore, recovery copy, quota failure, retry, multi-tab merge, backup import, unfinished drafts, invalid-file rejection and damaged-storage repair.');

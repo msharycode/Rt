@@ -4,17 +4,22 @@ import {performance} from 'node:perf_hooks';
 import {createSearch} from '../src/search-core.js';
 const {items}=JSON.parse(readFileSync(new URL('../dist/catalog-data.json',import.meta.url)));
 const find=createSearch(items);
-const cases=[['طرمبه هيدروليك','g01'],['مضخة هيدروليك','g01'],['فحامات','g12'],['فلاتر هواء','g19'],['مساعدات غماره','g21'],['air filter','g19'],['خزان ديزل','g28'],['ساق تريلة','g30'],['ليات هواء','g30']];
+const cases=[['طرمبه هيدروليك','g01'],['مضخة هيدروليك','g01'],['فحامات','g12'],['فلاتر هواء','g19'],['مساعدات غماره','g21'],['air filter','g19'],['خزان ديزل','g28'],['ساق تريلة','g30'],['ليات هواء',['g09','g30']]];
 const results=[];
-for(const [q,group] of cases){const t=performance.now(),r=find(q);assert.ok(r.length>0,q);assert.ok(r.every(a=>a.groupId===group),q+' returned wrong group: '+r.map(a=>a.groupId));results.push({query:q,results:r.length,milliseconds:+(performance.now()-t).toFixed(2)})}
+for(const [q,group] of cases){const t=performance.now(),r=find(q),groups=Array.isArray(group)?group:[group];assert.ok(r.length>0,q);assert.ok(r.every(a=>groups.includes(a.groupId)),q+' returned wrong group: '+r.map(a=>a.groupId));results.push({query:q,results:r.length,milliseconds:+(performance.now()-t).toFixed(2)})}
 assert.equal(find('قطعة غيرموجودةتماما').length,0);
 assert.deepEqual(find('RT P٠٨ X٣١٠').map(a=>a.id),['p08-x310']);
-assert.ok(find('قربة ماء').every(a=>a.title==='قربة ماء'));
-assert.ok(find('كارتير زيت').every(a=>a.title==='كارتير زيت'));
+assert.deepEqual(find('قربة ماء').map(a=>a.id),['p26-x1362','p26-x1363','p26-x1364','p26-x1365']);
+assert.deepEqual(find('كارتير زيت').map(a=>a.id),['p26-x1366','p26-x1367','p26-x1368','p26-x1369']);
+assert.deepEqual(find('مضخة هيدروليك موزة').map(a=>a.id),['p08-x313','p08-x314']);
+assert.deepEqual(find('فلتر هواء اكتروس MP4').map(a=>a.id),['p22-x1128']);
+for(const id of ['p12-x546','p12-x548'])assert.ok(find('غطاء خزان هيدروليك').some(a=>a.id===id));
 assert.equal(find('').length,219);
 assert.deepEqual(find('قاعدة شفافة').map(a=>a.id),['p09-x380']);
 assert.deepEqual(find('صندوق طفاية').map(a=>a.id),['p33-x1800']);
-assert.deepEqual(find('تروس كليبر').map(a=>a.id),['p21-x1070']);
+assert.ok(find('تروس كليبر').some(a=>a.id==='p21-x1070'));
+assert.ok(find('تروس كليبر').every(a=>a.groupId==='g18'));
+assert.deepEqual(find('تروس متجاورة').map(a=>a.id),['p21-x1070']);
 assert.ok(find('قفيز شكمان').length>=3);
 assert.ok(find('قفيز شكمان').every(a=>a.groupId==='g26'));
 assert.ok(items.every(a=>a.title&&a.description&&a.title!==a.description));

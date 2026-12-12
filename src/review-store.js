@@ -108,7 +108,10 @@ export function openReviewStore(storage, items, clock = Date.now) {
       const item = known.get(id);
       if (!item || !text(title) || title.length > 160) throw new Error('اسم غير صالح.');
       const previous = snapshot.entries[id];
-      snapshot.entries[id] = {title, originalTitle: previous?.originalTitle || item.title, updatedAt: stamp()};
+      // An earlier draft may already be the published name after an import.
+      // Start subsequent corrections from that current published baseline.
+      const originalTitle = previous && previous.title.trim() !== item.title.trim() ? previous.originalTitle : item.title;
+      snapshot.entries[id] = {title, originalTitle, updatedAt: stamp()};
       return save();
     },
     setView(view) {
