@@ -3,3 +3,5 @@ dist/__qa/
 *.tar.gz
 __pycache__/
 _site/
+_production/
+RT-Website-Production.zip
