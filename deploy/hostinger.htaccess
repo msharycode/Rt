@@ -1,0 +1,30 @@
+# RT static website deployment, 2026-12-14
+DirectoryIndex index.html index.php
+ErrorDocument 404 /404.html
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteCond %{HTTP_HOST} ^www\.rtsparepart\.com$ [NC]
+RewriteRule ^ https://rtsparepart.com%{REQUEST_URI} [R=301,L]
+RewriteRule ^المنتجات-2/?$ /products/ [R=301,L,NE]
+RewriteRule ^تواصل-معنا/?$ /contact/ [R=301,L,NE]
+</IfModule>
+# BEGIN Really Simple Security Redirect
+<IfModule mod_rewrite.c>
+RewriteEngine on
+RewriteCond %{HTTP_USER_AGENT} !lscache_runner [NC]
+RewriteCond %{HTTP:X-Forwarded-Proto} !https
+RewriteRule ^(.*)$ https://%{HTTP_HOST}/$1 [R=301,L]
+</IfModule>
+# END Really Simple Security Redirect
+# BEGIN LSCACHE
+# END LSCACHE
+# BEGIN NON_LSCACHE
+# END NON_LSCACHE
+# BEGIN LiteSpeed
+# التعليمات (الأسطر) بين "BEGIN LiteSpeed" و "END LiteSpeed"
+# تم إنشاؤها ديناميكيًا، ويجب تعديلها فقط من خلال مرشحات ووردبريس (WordPress Filters).
+# أي تغييرات على التعليمات بين هذه العلامات سيتم الكتابة فوقها.
+<IfModule Litespeed>
+SetEnv noabort 1
+</IfModule>
+# END LiteSpeed
