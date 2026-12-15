@@ -169,7 +169,7 @@ def build(root, dist, base):
             doc=doc.replace('</head>','<link rel="stylesheet" href="/bilingual.css"><script src="/language.js" defer></script></head>')
             # A visitor may already have the Arabic-only JavaScript cached.
             for asset in ('app.js','catalog.js','movement.js','language.js','bilingual.css'):
-                doc=doc.replace('"/'+asset+'"','"/'+asset+'?v=20261215-en3"')
+                doc=doc.replace('"/'+asset+'"','"/'+asset+'?v=20261215-en4"')
             if lang=='en':
                 doc=doc.replace('Watch the video</span>','Watch the video · Arabic audio</span>')
                 doc=re.sub(r'<link rel="preload"[^>]+as="font"[^>]*>','',doc)

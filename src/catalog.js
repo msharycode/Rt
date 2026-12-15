@@ -5,7 +5,7 @@ const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const root=$('#catalog-results');
 if(root)start().catch(()=>{const note=document.createElement('p');note.className='catalog-note';note.textContent=t('تعذر تحميل البحث. أعد تحميل الصفحة للمحاولة مجددًا.',"Search could not load. Reload the page to try again.");root.before(note);$('[data-load-more]').hidden=true});
 async function start(){
- const response=await fetch(sitePath('/catalog-data.json')+'?v=20261215-en3');if(!response.ok)throw Error('catalog');const data=await response.json(),find=createSearch(data.items),groups=new Map(data.groups.map(g=>[g.id,g]));
+ const response=await fetch(sitePath('/catalog-data.json')+'?v=20261215-en4');if(!response.ok)throw Error('catalog');const data=await response.json(),find=createSearch(data.items),groups=new Map(data.groups.map(g=>[g.id,g]));
  const search=$('#parts-search'),hub=$('.catalog-hub'),tabs=$('.catalog-section-rail');let timer;
  const families=new Map($$('[data-family]').map(b=>[b.dataset.family,b.dataset.familyLabel||b.textContent.trim()]));
  const state={q:'',family:'all',group:'all',sort:'catalog',limit:24};

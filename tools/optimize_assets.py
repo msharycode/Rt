@@ -33,7 +33,7 @@ for page in DIST.rglob('*.html'):
     text=page.read_text()
     for name in styles:
         text=re.sub(r'<link rel="stylesheet" href="/'+re.escape(name)+r'(?:\?[^\"]*)?">','',text)
-    text=text.replace('</head>','<link rel="stylesheet" href="/site.css?v=20261215-en3"></head>')
+    text=text.replace('</head>','<link rel="stylesheet" href="/site.css?v=20261215-en4"></head>')
     def thumbnail_img(match):
         return re.sub(r'(?<![-\w])src="([^"]+)"',lambda src:'src="'+thumbs.get(src[1],src[1])+'"',match[0])
     text=re.sub(r'<img\b[^>]*>',thumbnail_img,text)

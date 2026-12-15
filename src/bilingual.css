@@ -24,3 +24,13 @@ html[dir=ltr] .hero-search input,html[dir=ltr] .parts-search input{text-align:le
 @media(max-width:360px){.logo img{width:121px}.language-switch{padding-inline:7px}.container{width:calc(100% - 32px)}}
 /* Avoid repainting a blurred sticky header over every frame while scrolling. */
 @media(max-width:900px){.site-header{background:#fff;backdrop-filter:none}.hero-shortcuts a{backdrop-filter:none}.country-border{filter:none}}
+
+/* Staff mail appears only after opening the menu. */
+.staff-access-menu{position:relative}
+.staff-access-menu summary{list-style:none;cursor:pointer}
+.staff-access-menu summary::-webkit-details-marker{display:none}
+.staff-access-panel{position:absolute;top:calc(100% + 12px);inset-inline-end:0;min-width:195px;padding:8px;background:#fff;border:1px solid #dce2df;border-radius:8px;box-shadow:0 8px 24px #10182014}
+.staff-mail-link{display:flex;align-items:center;gap:9px;min-height:44px;padding:11px 12px;white-space:nowrap;color:#42575b;font-size:.9rem;font-weight:700;border-radius:4px}
+.staff-mail-link:hover{background:#f4f6f3;color:#17282e}
+.main-nav .staff-mail-mobile{display:none}
+@media(max-width:900px){.staff-access-menu{display:none}.main-nav .staff-mail-mobile{display:flex;align-items:center;gap:9px;min-height:48px;margin-block-start:12px;padding-block:14px;border-block-start:1px solid #dce2df;color:#42575b;font-size:.9rem;font-weight:700}}
