@@ -34,10 +34,16 @@ jobs:
         with:
           node-version: '22'
           cache: npm
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
       - run: npm ci --no-audit --no-fund
+      - run: python3 -m pip install --disable-pip-version-check -q -r requirements-build.txt
       - run: npm run build
       - run: node qa/search-check.mjs && node qa/bilingual-check.mjs && python3 qa/refinements-check.py
       - run: node qa/review-store-check.mjs
+      - run: python3 qa/graphics-performance-check.py
       - run: python3 tools/prepare_pages.py --url https://msharycode.github.io/Rt/
       - run: python3 qa/pages-check.py
       - run: python3 qa/layout-preview.py

@@ -102,10 +102,17 @@ def build(root, dist, base):
         return urlunsplit(p._replace(path='/en'+p.path))
 
     class EnglishHTML(HTMLParser):
-        def __init__(self):super().__init__(convert_charrefs=False);self.out=[];self.script=None
+        def __init__(self):super().__init__(convert_charrefs=False);self.out=[];self.script=None;self.svg_depth=0;self.svg_names=[]
         def handle_decl(self,value):self.out.append('<!'+value+'>')
         def handle_comment(self,value):self.out.append('<!--'+value+'-->')
         def handle_starttag(self,tag,attrs):
+            # SVG is foreign content: preserve its case-sensitive attributes and
+            # self-closing shapes. HTML serialization must not nest those shapes.
+            if tag=='svg' or self.svg_depth:
+                if tag=='svg':self.svg_depth+=1
+                self.svg_names.append(re.match(r'<([^\s/>]+)',self.get_starttag_text())[1])
+                self.out.append(self.get_starttag_text())
+                return
             attrs=dict(attrs)
             if tag=='html':attrs.update(lang='en',dir='ltr')
             if tag=='script':self.script=attrs.get('type','script')
@@ -118,8 +125,17 @@ def build(root, dist, base):
                 if key=='content' and attrs.get('property')=='og:locale':value='en_GB'
                 attrs[key]=value
             self.out.append('<'+tag+''.join(' '+k+('="'+html.escape(v,quote=True)+'"' if v is not None else '') for k,v in attrs.items())+'>')
-        def handle_startendtag(self,tag,attrs):self.handle_starttag(tag,attrs)
+        def handle_startendtag(self,tag,attrs):
+            if self.svg_depth or tag=='svg':
+                self.out.append(self.get_starttag_text())
+            else:self.handle_starttag(tag,attrs)
         def handle_endtag(self,tag):
+            if self.svg_depth:
+                original_name=self.svg_names.pop()
+                assert original_name.lower()==tag
+                self.out.append('</'+original_name+'>')
+                if tag=='svg':self.svg_depth-=1
+                return
             self.out.append('</'+tag+'>')
             if tag=='script':self.script=None
         def handle_data(self,value):
@@ -153,9 +169,10 @@ def build(root, dist, base):
             doc=doc.replace('</head>','<link rel="stylesheet" href="/bilingual.css"><script src="/language.js" defer></script></head>')
             # A visitor may already have the Arabic-only JavaScript cached.
             for asset in ('app.js','catalog.js','movement.js','language.js','bilingual.css'):
-                doc=doc.replace('"/'+asset+'"','"/'+asset+'?v=20261215-en2"')
+                doc=doc.replace('"/'+asset+'"','"/'+asset+'?v=20261215-en3"')
             if lang=='en':
                 doc=doc.replace('Watch the video</span>','Watch the video · Arabic audio</span>')
+                doc=re.sub(r'<link rel="preload"[^>]+as="font"[^>]*>','',doc)
             return doc
         path.write_text(enhance(source,'ar'))
         target=dist/'en'/rel;target.parent.mkdir(parents=True,exist_ok=True);target.write_text(enhance(english,'en'))
@@ -163,7 +180,7 @@ def build(root, dist, base):
     data=json.loads((dist/'catalog-data.json').read_text())
     for item in data['items']:
         product=products[item['id']]
-        item['searchAliases']=' '.join((original[item['id']]['title'],original[item['id']]['description'],product['title'],product['description']))
+        item['searchAliases']=' '.join((original[item['id']]['title'],product['title']))
     (dist/'catalog-data.json').write_text(json.dumps(data,ensure_ascii=False,separators=(',',':')))
     english=json.loads(json.dumps(data))
     for group in english['groups']:

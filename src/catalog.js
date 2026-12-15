@@ -1,12 +1,11 @@
 import {t, locale} from './i18n.js';
 import {createSearch} from './search-core.js';
-import {animate} from 'motion/mini';
 import {sitePath} from './site-path.js';
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const root=$('#catalog-results');
 if(root)start().catch(()=>{const note=document.createElement('p');note.className='catalog-note';note.textContent=t('تعذر تحميل البحث. أعد تحميل الصفحة للمحاولة مجددًا.',"Search could not load. Reload the page to try again.");root.before(note);$('[data-load-more]').hidden=true});
 async function start(){
- const response=await fetch(sitePath('/catalog-data.json')+'?v=20261215-en2');if(!response.ok)throw Error('catalog');const data=await response.json(),find=createSearch(data.items),groups=new Map(data.groups.map(g=>[g.id,g]));
+ const response=await fetch(sitePath('/catalog-data.json')+'?v=20261215-en3');if(!response.ok)throw Error('catalog');const data=await response.json(),find=createSearch(data.items),groups=new Map(data.groups.map(g=>[g.id,g]));
  const search=$('#parts-search'),hub=$('.catalog-hub'),tabs=$('.catalog-section-rail');let timer;
  const families=new Map($$('[data-family]').map(b=>[b.dataset.family,b.dataset.familyLabel||b.textContent.trim()]));
  const state={q:'',family:'all',group:'all',sort:'catalog',limit:24};
@@ -15,7 +14,7 @@ async function start(){
  function commit(push=true){const target=url();if(target===location.pathname+location.search)return;const depth=history.state?.rtCatalogDepth||0;history[push?'pushState':'replaceState']({...history.state,rtCatalog:true,rtCatalogDepth:depth+(push?1:0)},'',target);window.dispatchEvent(new Event('site-navigation'))}
  const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
  const zoom='<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="m15 15 5 5M10 7v6M7 10h6"/></svg>';
- function card(a){const attrs=' data-product-image data-src="'+esc(a.src)+'" data-title="'+esc(a.title)+'" data-description="'+esc(a.description)+'" data-ref="'+esc(a.ref)+'" data-contact="'+esc(a.contact)+'"';return '<article class="catalog-product"><button type="button" class="catalog-product-open"'+attrs+' aria-label="'+esc(t('عرض تفاصيل ','View ')+a.title+t('، ',', ')+a.ref)+'"><span class="catalog-product-picture"><img src="'+esc(a.src)+'" alt="'+esc(a.title)+'" width="'+a.width+'" height="'+a.height+'" loading="lazy" decoding="async"><span class="catalog-product-zoom" aria-hidden="true">'+zoom+'</span></span><span class="catalog-product-copy"><strong class="catalog-product-name">'+esc(a.title)+'</strong><span class="catalog-product-summary">'+esc(a.description)+'</span></span></button></article>'}
+ function card(a){const attrs=' data-product-image data-src="'+esc(a.src)+'" data-title="'+esc(a.title)+'" data-description="'+esc(a.description)+'" data-ref="'+esc(a.ref)+'" data-contact="'+esc(a.contact)+'"';return '<article class="catalog-product"><button type="button" class="catalog-product-open"'+attrs+' aria-label="'+esc(t('عرض تفاصيل ','View ')+a.title+t('، ',', ')+a.ref)+'"><span class="catalog-product-picture"><img src="'+esc(a.thumb||a.src)+'" alt="'+esc(a.title)+'" width="'+a.width+'" height="'+a.height+'" loading="lazy" decoding="async"><span class="catalog-product-zoom" aria-hidden="true">'+zoom+'</span></span><span class="catalog-product-copy"><strong class="catalog-product-name">'+esc(a.title)+'</strong><span class="catalog-product-summary">'+esc(a.description)+'</span></span></button></article>'}
 
  function matching(){const rows=find(state.q).filter(a=>(state.family==='all'||a.family===state.family)&&(state.group==='all'||a.groupId===state.group));if(state.sort==='name')rows.sort((a,b)=>a.title.localeCompare(b.title,locale));return rows}
  function centerTab(){const active=tabs.querySelector('[aria-pressed=true]');if(!active)return;const a=active.getBoundingClientRect(),r=tabs.getBoundingClientRect();if(a.left<r.left||a.right>r.right)tabs.scrollBy({left:a.left+a.width/2-r.left-r.width/2,behavior:'instant'})}
@@ -35,7 +34,7 @@ async function start(){
   for(const [key,label] of [['q',state.q],['family',state.family!=='all'?families.get(state.family):'']]){if(!label)continue;const b=document.createElement('button');b.type='button';b.textContent=label+' ×';b.setAttribute('aria-label',t('إزالة ',"Remove ")+label);b.onclick=()=>{state[key]=key==='q'?'':'all';search.value=state.q;state.limit=24;commit();render()};active.append(b)}
   const filterCount=$('[data-filter-count]');filterCount.hidden=state.family==='all';filterCount.textContent=state.family==='all'?'':'1';
 
-  centerTab();if(!matchMedia('(prefers-reduced-motion: reduce)').matches)[...root.children].slice(previous,previous+8).forEach((c,i)=>animate(c,{opacity:[.85,1],transform:['translateY(7px)','translateY(0px)']},{duration:.18,delay:i*.01,ease:[.22,1,.36,1]}));
+  centerTab();
  }
  function chooseGroup(id){setSections(false);clearTimeout(timer);state.group=groups.has(id)?id:'all';if(state.group!=='all'&&state.family!=='all'&&groups.get(id).family!==state.family)state.family='all';state.q='';search.value='';state.limit=24;commit();render();if(sidebar.classList.contains('is-open'))setFilters(false);revealResults()}
  search.addEventListener('input',()=>{clearTimeout(timer);timer=setTimeout(()=>{state.q=search.value.trim();state.limit=24;commit(false);render()},100)});

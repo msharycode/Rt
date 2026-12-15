@@ -35,7 +35,7 @@ for f in pages:
     if '__qa' in f.parts:continue
     raw=f.read_text();p=Page();p.feed(raw);english='en' in f.relative_to(DIST).parts
     assert p.h1==1,(f,p.h1)
-    assert '/refinements.css' in raw and '/catalog-hub.css' in raw and 'data-brand-pause' not in raw
+    assert '/site.css' in raw and 'data-brand-pause' not in raw
     assert p.back and 'data-local-back' not in raw and 'data-back-top' not in raw,f
     if 'products' in f.parts:
         assert p.catalog and len(p.tabs)==31 and len(set(p.tabs))==31,f

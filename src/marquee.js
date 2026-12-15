@@ -10,5 +10,9 @@ export function initBrandRails(){
    track.style.setProperty('--brand-period',`${width}px`);track.style.setProperty('--brand-duration',`${width/38}s`);rail.dataset.marqueeReady='true';
   }
   Promise.all([...sequence.querySelectorAll('img')].map(img=>img.decode().catch(()=>{}))).then(()=>{new ResizeObserver(size).observe(rail);size()});
+  let visible=false;
+  const pause=()=>{track.style.animationPlayState=visible&&!document.hidden?'running':'paused'};
+  pause();new IntersectionObserver(entries=>{visible=entries[0].isIntersecting;pause()}).observe(rail);
+  document.addEventListener('visibilitychange',pause);
  }
 }

@@ -1,6 +1,15 @@
 # RT static website deployment, 2026-12-14
 DirectoryIndex index.html index.php
 ErrorDocument 404 /404.html
+# Only static, versioned site files are cached; HTML stays revalidatable.
+<IfModule mod_headers.c>
+<FilesMatch "^(site\.css|app\.js|catalog\.js|movement\.js|language\.js|catalog-data\.json)$">
+Header set Cache-Control "public, max-age=86400"
+</FilesMatch>
+<FilesMatch "\.html$">
+Header set Cache-Control "no-cache"
+</FilesMatch>
+</IfModule>
 <IfModule mod_rewrite.c>
 RewriteEngine On
 RewriteCond %{HTTP_HOST} ^www\.rtsparepart\.com$ [NC]
