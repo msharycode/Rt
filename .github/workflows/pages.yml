@@ -36,10 +36,11 @@ jobs:
           cache: npm
       - run: npm ci --no-audit --no-fund
       - run: npm run build
-      - run: node qa/search-check.mjs && python3 qa/refinements-check.py
+      - run: node qa/search-check.mjs && node qa/bilingual-check.mjs && python3 qa/refinements-check.py
       - run: node qa/review-store-check.mjs
       - run: python3 tools/prepare_pages.py --url https://msharycode.github.io/Rt/
       - run: python3 qa/pages-check.py
+      - run: python3 qa/layout-preview.py
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site

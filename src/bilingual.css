@@ -1,0 +1,24 @@
+/* The language switch stays outside the collapsible menu at every width. */
+.language-switch{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:44px;padding:8px 12px;border:1px solid #cbd3ce;border-radius:7px;font-size:.875rem;font-weight:700;line-height:1.4;white-space:nowrap;flex-shrink:0;background:#fff;color:#17282e}
+.language-switch:hover{border-color:#7c8900;background:#ffed001c}
+.language-switch:focus-visible{outline:3px solid #877200;outline-offset:3px}
+.nav-tools{flex-shrink:0}.nav-row{gap:16px}.main-nav{min-width:0}
+html[lang=en] body{font-family:Arial,Helvetica,sans-serif;line-height:1.65}
+html[lang=en] h1,html[lang=en] h2,html[lang=en] h3{letter-spacing:-.025em;line-height:1.2}
+html[lang=en] .engine-hero h1{font-size:clamp(2.8rem,4.7vw,4.7rem)}
+html[lang=en] .hero-identity{max-width:630px}
+html[lang=en] .hero-proof-text{line-height:1.4}
+html[lang=en] .catalog-product-name{line-height:1.45}
+html[lang=en] .catalog-product-summary{line-height:1.6}
+html[lang=en] .family-card-count{max-width:28%;line-height:1.4}
+html[lang=en] .contact-method strong{direction:ltr!important}
+html[dir=ltr] .hero-road-photo:after{background:linear-gradient(90deg,#10171c 0%,#10171cd4 12%,#10171c22 52%,#10171c15),linear-gradient(0deg,#10171cec,transparent 30%)}
+html[dir=ltr] .hero-blueprint{mask-image:linear-gradient(90deg,#000,transparent 70%)}
+html[dir=ltr] .site-back svg{transform:scaleX(-1)}
+html[dir=ltr] .catalog-app .catalog-sidebar:not(.is-open){transform:translateX(-105%)}
+html[dir=ltr] .catalog-app .catalog-sidebar.is-open{transform:translateX(0)}
+html[dir=ltr] .hero-search input,html[dir=ltr] .parts-search input{text-align:left}
+@media(min-width:901px) and (max-width:1180px){.header-cta{display:none}.main-nav a{padding-inline:8px;font-size:.86rem}.nav-row{gap:12px}}
+@media(max-width:900px){.header-cta{display:none}.nav-row{gap:10px}.logo{flex-shrink:1;min-width:0}.logo img{width:165px;max-width:100%}.language-switch{padding:8px 10px}.nav-tools{gap:4px}html[dir=ltr] .hero-road-photo:after{background:linear-gradient(90deg,#10171c 0%,#10171cce 25%,#10171c22 80%),linear-gradient(0deg,#10171ce6,transparent 40%)}}
+@media(max-width:600px){.nav-row{gap:7px}.logo img{width:139px;height:38px}.language-switch{padding:8px;gap:5px;font-size:.82rem}.language-switch svg{width:16px}.nav-tools{gap:2px}.nav-tools .icon-btn{width:34px;min-height:44px}.nav-tools [data-search-toggle]{display:none}html[lang=en] .engine-hero h1{font-size:clamp(2.5rem,9vw,3.4rem)}html[lang=en] .engine-hero-content{min-height:750px}html[lang=en] .family-card h3{max-width:100%;font-size:1rem}html[lang=en] .family-card-count{max-width:none;display:block;float:none;text-align:left}html[lang=en] .family-overview .section-top{flex-wrap:wrap}html[lang=en] .hero-identity p{font-size:1rem}html[dir=ltr] .hero-road-photo:after{background:linear-gradient(180deg,#10171c 0%,#10171c88 24%,#10171c00 60%,#10171ce6 100%),linear-gradient(90deg,#10171c66,#10171c00)}}
+@media(max-width:360px){.logo img{width:121px}.language-switch{padding-inline:7px}.container{width:calc(100% - 32px)}}

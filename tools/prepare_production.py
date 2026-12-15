@@ -19,7 +19,7 @@ def prepare(url, htaccess=None):
     export(origin, output)
     for path in output.rglob('*.html'):
         text = path.read_text()
-        private = path.relative_to(output).as_posix() in ('review/index.html', '404.html')
+        private = path.relative_to(output).as_posix() in ('review/index.html', '404.html', 'en/404.html')
         text = re.sub(r'(<meta name="robots" content=")[^"]*(">)', lambda match: match[1] + ('noindex,nofollow' if private else 'index,follow') + match[2], text)
         path.write_text(text)
     (output / 'robots.txt').write_text('User-agent: *\nAllow: /\nDisallow: /review/\n\nSitemap: ' + origin + '/sitemap.xml\n')

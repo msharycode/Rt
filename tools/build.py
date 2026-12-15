@@ -115,3 +115,5 @@ build_review(ROOT,DIST,BASE)
 (DIST/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join('<url><loc>'+BASE+p+'</loc></url>' for p in PATHS if p!='/media-credits/')+'</urlset>')
 (DIST/'404.html').write_text((DIST/'index.html').read_text().replace('<title>اتحاد النظم التجارية | قطع غيار الشاحنات والمقطورات</title>','<title>الصفحة غير موجودة | اتحاد النظم التجارية</title>').replace('<main id="main">'+(DIST/'index.html').read_text().split('<main id="main">')[1].split('</main>')[0]+'</main>','<main id="main">'+heading('هذه الصفحة غير موجودة','يمكنك العودة للرئيسية أو تصفح أقسام قطع الغيار.')+contactstrip()+'</main>'))
 print(json.dumps({'html_pages':len(PATHS),'groups':len(C),'images':sum(len(g['images']) for g in C)},ensure_ascii=False))
+from bilingual import build as build_bilingual
+build_bilingual(ROOT,DIST,BASE)

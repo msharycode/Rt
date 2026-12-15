@@ -19,20 +19,21 @@ class Page(HTMLParser):
         if tag=='h1':self.h1+=1
 
 count=0
-def check_wa(url):
+def check_wa(url,english=False):
     global count
     p=urlparse(url)
     if 'whatsapp' not in p.netloc and p.netloc!='wa.me':return
     assert p.netloc=='api.whatsapp.com' and p.path=='/send',url
     q=parse_qs(p.query);assert q['phone']==['966567365718']
     message=q['text'][0];lines=message.splitlines()
-    assert len(lines)==2 and lines[0]=='السلام عليكم ورحمة الله وبركاته' and lines[1].startswith('استفسار عن '),message
+    assert len(lines)==2,message
+    assert (lines[0]=='Hello,' and lines[1].startswith('I would like to ask about ')) if english else (lines[0]=='السلام عليكم ورحمة الله وبركاته' and lines[1].startswith('استفسار عن ')),message
     count+=1
 
 pages=[f for f in DIST.rglob('*.html') if 'review' not in f.relative_to(DIST).parts]
 for f in pages:
     if '__qa' in f.parts:continue
-    raw=f.read_text();p=Page();p.feed(raw)
+    raw=f.read_text();p=Page();p.feed(raw);english='en' in f.relative_to(DIST).parts
     assert p.h1==1,(f,p.h1)
     assert '/refinements.css' in raw and '/catalog-hub.css' in raw and 'data-brand-pause' not in raw
     assert p.back and 'data-local-back' not in raw and 'data-back-top' not in raw,f
@@ -44,9 +45,9 @@ for f in pages:
         assert 'الأقسام والفلاتر' not in raw and 'data-find-group' not in raw,f
         assert 'catalog-product-summary' in raw and 'part-category' not in raw,f
     if f.parent.name in ('dist','contact','services','about') and f.name!='404.html':
-        assert set(p.maps)=={'الرياض','الدمام','حائل','جدة','المدينة المنورة'},f
+        assert set(p.maps)==({'Riyadh','Dammam','Hail','Jeddah','Madinah'} if english else {'الرياض','الدمام','حائل','جدة','المدينة المنورة'}),f
     for link in p.links:
-        check_wa(link)
+        check_wa(link,english)
         parsed=urlparse(link)
         if link.startswith('/'):
             target=DIST/parsed.path.lstrip('/')
