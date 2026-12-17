@@ -9,10 +9,14 @@ from urllib.parse import urljoin, urlsplit
 ROOT = Path(__file__).resolve().parents[1] / '_site'
 SITE = 'https://msharycode.github.io/Rt/'
 PREFIX = '/Rt/'
+# The maker's portfolio is a separate website on the same Pages hostname.
+EXTERNAL_LINKS = {'https://msharycode.github.io/'}
 
 
 def check_url(value, current):
     if not value or value.startswith(('#', 'data:', 'mailto:', 'tel:')):
+        return
+    if value in EXTERNAL_LINKS:
         return
     target = urlsplit(urljoin(current, value))
     if target.netloc != urlsplit(SITE).netloc:
@@ -71,3 +75,4 @@ assert (ROOT / 'assets/company-film-v6.mp4').stat().st_size == 6505690
 assert len(pages) == 75
 assert len(list((ROOT / 'en').rglob('*.html'))) == 37
 print(json.dumps({'status': 'passed', 'pages': len(pages), 'links': links, 'catalog_images': len(data['items'])}))
+
